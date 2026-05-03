@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RYXX MARKET</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:linear-gradient(135deg,#020202,#0f0f0f);color:#fff}
+
+/* HEADER TANPA GAMBAR */
+header{
+  height:380px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:linear-gradient(135deg,#000,#1a1a1a);
+}
+
+.hero{position:relative}
+
+/* LOGO */
+.logo{
+  width:90px;
+  margin-bottom:10px;
+  animation:fadeUp 1s ease, shake 3s ease-in-out infinite;
+  filter:drop-shadow(0 0 10px rgba(200,169,106,0.5));
+}
+
+/* TEXT */
+.main-text{
+  font-size:45px;
+  font-weight:800;
+  background:linear-gradient(90deg,#ffffff,#c8a96a,#ffffff);
+  background-size:200%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:shine 3s linear infinite, fadeUp 1.5s ease;
+}
+
+.sub-text{
+  margin-top:10px;
+  font-size:18px;
+  line-height:1.6;
+  opacity:0;
+  animation:fadeUp 2s ease forwards;
+  animation-delay:1.5s;
+}
+
+.hero-btns{
+  margin-top:20px;
+  animation:fadeUp 2.5s ease;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:14px 28px;
+  background:linear-gradient(45deg,#3b2f2f,#8b6f47);
+  color:#fff;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+.btn:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 20px #8b6f47;
+}
+
+/* SECTION */
+section{padding:30px;max-width:1100px;margin:auto}
+h2{margin-top:20px;color:#c8a96a}
+
+/* CARD */
+.card{
+  background:rgba(20,20,20,0.85);
+  backdrop-filter:blur(10px);
+  padding:20px;
+  border-radius:16px;
+  margin-top:15px;
+  border:1px solid rgba(200,169,106,0.2);
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 0 25px rgba(200,169,106,0.2);
+}
+
+/* FLOAT WA */
+.floating-wa{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#3b2f2f;
+  padding:15px 18px;
+  border-radius:50px;
+  color:#fff;
+  text-decoration:none;
+  animation:pulse 1.5s infinite;
+}
+
+/* NOTIF ORDER */
+#notif-order{
+  position:fixed;
+  bottom:90px;
+  left:20px;
+  background:#1e1e1e;
+  color:#fff;
+  padding:12px 18px;
+  border-radius:10px;
+  font-size:14px;
+  box-shadow:0 0 10px rgba(0,0,0,0.5);
+  opacity:0;
+  transform:translateY(20px);
+  transition:0.5s;
+  z-index:999;
+  border-left:4px solid #c8a96a;
+}
+
+/* ANIMASI */
+@keyframes shine{0%{background-position:0%}100%{background-position:200%}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes shake{
+  0%{transform:rotate(0deg)}
+  25%{transform:rotate(2deg)}
+  50%{transform:rotate(0deg)}
+  75%{transform:rotate(-2deg)}
+  100%{transform:rotate(0deg)}
+}
+
+footer{text-align:center;padding:20px;background:#000;margin-top:30px}
+</style></head><body><header>
+<div class="hero">
+  <img src="logo.png" class="logo">  <h1 class="main-text">WELCOME RYXX MARKET</h1>  <h2 class="sub-text">
+    AMANAH • AMAN • TERPERCAYA <br>
+    🔥 MEMENUHI SEMUA KEBUTUHAN GAME MU 🔥
+  </h2>  <div class="hero-btns">
+    <a href="https://wa.me/6283170791900?text=Halo%20admin%20saya%20mau%20top%20up" class="btn">TOP UP SEKARANG</a>
+    <a href="https://wa.me/6283170791900?text=Halo%20admin%20saya%20mau%20beli%20akun" class="btn">BELI AKUN</a>
+  </div>
+</div>
+</header><section>
+<h2>🎮 Jual Beli Akun Game</h2>
+<div class="card">
+<a href="https://whatsapp.com/channel/0029VbCGYBF7IUYNkwyAEt0v" class="btn">STOK AKUN FREE FIRE</a>
+<a href="https://wa.me/6283170791900?text=Halo%20admin%20saya%20mau%20jual%20akun" class="btn">JUAL AKUN</a>
+</div><h2>📢 GROUP JB RYXX MARKET</h2>
+<div class="card">
+<a href="https://chat.whatsapp.com/DU6i5MLhMDSCDWckdZxrrs" class="btn">GB JB 1</a>
+<a href="https://chat.whatsapp.com/HXbWhc9PNLH44apadH6Sc2" class="btn">GB JB 2</a>
+</div><h2>💎 Top Up Game</h2>
+<div class="card">
+<a href="https://wa.me/6283170791900?text=Halo%20admin%20saya%20mau%20top%20up" class="btn">TOP UP ALL GAME</a>
+</div><h2>⭐ Testimoni</h2>
+<div class="card">
+<p>Lihat bukti transaksi & kepuasan customer:</p>
+<a href="https://whatsapp.com/channel/0029Vb74JFoEquiS66Dd2V1l" class="btn">LIHAT TESTIMONI</a>
+</div>
+</section><a href="https://wa.me/6283170791900?text=Halo%20admin%20RYXX%20MARKET" class="floating-wa">💬</a>
+
+<div id="notif-order"></div><script>
+// NOTIF ORDER
+const orders = [
+  "Agus dari Jakarta top up 86 Diamond 💎",
+  "Rizky dari Bandung beli akun FF Sultan 🔥",
+  "Fajar dari Surabaya top up ML 💎",
+  "Dimas beli akun ML Skin Epic 🎮",
+  "Budi top up UC PUBG 🎯",
+  "Rian beli akun murah 🛒",
+  "Aldi top up Robux 💎"
+];
+
+function showNotif(){
+  const notif = document.getElementById("notif-order");
+  const random = orders[Math.floor(Math.random() * orders.length)];
+
+  notif.innerText = random;
+  notif.style.opacity = "1";
+  notif.style.transform = "translateY(0)";
+
+  setTimeout(()=>{
+    notif.style.opacity = "0";
+    notif.style.transform = "translateY(20px)";
+  }, 3000);
+}
+
+setInterval(showNotif, 5000);
+</script><footer>© RYXX MARKET 2026</footer></body>
+</html>
